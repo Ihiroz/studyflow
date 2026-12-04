@@ -1,6 +1,10 @@
 # StudyFlow
 
+<<<<<<< HEAD
 Assignment and Lab Tracker...................Runeyai gaygayyai
+=======
+Assignment and Lab Tracker...................ku yai mak
+>>>>>>> feature-dashboard
 
 ## Description
 
